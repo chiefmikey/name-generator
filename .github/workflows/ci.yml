@@ -15,7 +15,7 @@ jobs:
         with:
           node-version: 22
           cache: 'npm'
-      - run: npm install --legacy-peer-deps
+      - run: npm ci --legacy-peer-deps
       # advisory: fixed at commit time by the mikey-pro runner; leftovers go to the lint-debt ledger
       - run: npx eslint .
         continue-on-error: true
