@@ -19,7 +19,7 @@
     "@babel/plugin-transform-runtime": "^8.1.5",
     "@babel/preset-env": "^8.1.5",
     "@babel/preset-typescript": "^8.1.5",
-    "@mikey-pro/eslint-config-vue": "^10.3.15",
+    "@mikey-pro/eslint-config-vue": "^10.3.19",
     "@types/webpack": "^5.28.5",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vitest/coverage-v8": "^5.1.2",
