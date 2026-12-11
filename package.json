@@ -16,7 +16,7 @@
   },
   "devDependencies": {
     "@babel/core": "^8.1.5",
-    "@babel/plugin-transform-runtime": "^8.1.5",
+    "@babel/plugin-transform-runtime": "^8.1.6",
     "@babel/preset-env": "^8.1.5",
     "@babel/preset-typescript": "^8.1.5",
     "@mikey-pro/eslint-config-vue": "^10.3.19",
