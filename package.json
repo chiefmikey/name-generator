@@ -36,6 +36,7 @@
     "prettier": "^3.10.3",
     "sass": "^2.1.0",
     "sass-loader": "^17.2.0",
+    "stylelint": "^17.16.0",
     "typescript": "^7.1.2",
     "vite": "^8.4.4",
     "vitest": "^5.1.2",
@@ -55,7 +56,9 @@
   },
   "license": "MIT",
   "author": "Mikl Wolfe <wolfe@mikl.io> (https://mikl.io)",
-  "browserslist": ["defaults"],
+  "browserslist": [
+    "defaults"
+  ],
   "prettier": "mikey-pro/prettier",
   "stylelint": {
     "extends": "mikey-pro/stylelint"
