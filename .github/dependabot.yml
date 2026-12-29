@@ -4,10 +4,22 @@ updates:
     directory: /
     schedule:
       interval: daily
-      time: 12:00
+      time: '12:00'
       timezone: America/Denver
     commit-message:
       prefix: actions
+    labels:
+      - dependencies
+    open-pull-requests-limit: 100
+
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: daily
+      time: '12:00'
+      timezone: America/Denver
+    commit-message:
+      prefix: npm
     labels:
       - dependencies
     open-pull-requests-limit: 100
